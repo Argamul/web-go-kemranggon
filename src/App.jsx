@@ -7,11 +7,11 @@ import Footer from './components/common/Footer.jsx';
 import ScrollTop from './components/ui/ScrollTop.jsx';
 
 // Komponen Halaman (Pages)
-import Homepage from './pages/Homepage.jsx';
-import Aboutpage from './pages/Aboutpage.jsx';
-import Pesatpage from './pages/Pesatpage.jsx';
-import Productpage from './pages/Productpage.jsx';
-import Mappage from './pages/Mappage.jsx';
+import Homepage from './pages/HomePage.jsx';
+import Aboutpage from './pages/AboutPage.jsx';
+import Pesatpage from './pages/PesatPage.jsx';
+import Productpage from './pages/ProductPage.jsx';
+import Mappage from './pages/MapPage.jsx';
 
 export default function App() {
   return (
