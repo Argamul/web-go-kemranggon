@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: #FFF8EC; /* Latar belakang krem khas tema PESAT */
+    margin: 0;
+    padding: 0;
+  }
+}
