@@ -1,4 +1,5 @@
 import React from 'react';
+import dawisImg from '../../assets/dawis-rt-5.jpg';
 
 export default function About() {
   return (
@@ -16,8 +17,7 @@ export default function About() {
       </div>
       <div className="w-full md:w-1/2">
         <img 
-          // Ganti dengan foto warga/kegiatan asli Dukuh Kemranggon
-          src="/images/dawis-rt-5.jpg"
+          src={dawisImg}
           alt="Kegiatan Warga Kemranggon" 
           className="rounded-2xl shadow-md object-cover h-[300px] w-full"
         />

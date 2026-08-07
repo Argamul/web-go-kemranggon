@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
-import { ArrowLeft, Map as MapIcon, Filter } from 'lucide-react';
+import { Map as MapIcon, Filter } from 'lucide-react';
 import L from 'leaflet';
+import BackButton from '../components/ui/BackButton.jsx';
 
 // Setup icon default Leaflet
 import markerIcon2x from 'leaflet/dist/images/marker-icon-2x.png';
@@ -16,7 +17,7 @@ L.Icon.Default.mergeOptions({
   shadowUrl: markerShadow,
 });
 
-export default function Mappage({ onNavigate }) {
+export default function Mappage() {
   const [activeFilter, setActiveFilter] = useState('Semua');
 
   // Daftar kategori filter
@@ -47,15 +48,11 @@ export default function Mappage({ onNavigate }) {
       {/* Header */}
       <div className="bg-white border-b border-slate-200 sticky top-0 z-10 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-          <button 
-            onClick={() => onNavigate('home')}
-            className="inline-flex items-center gap-2 text-slate-500 hover:text-green-600 transition-colors mb-4 font-medium"
-          >
-            <ArrowLeft className="w-5 h-5" />
-            Kembali
-          </button>
           
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          {/* Tombol Kembali dengan penyesuaian warna */}
+          <BackButton color="text-slate-500" hoverColor="hover:text-green-600" />
+          
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mt-2">
             <div>
               <h1 className="text-2xl md:text-3xl font-bold text-slate-800 flex items-center gap-2">
                 <MapIcon className="w-8 h-8 text-green-600" />

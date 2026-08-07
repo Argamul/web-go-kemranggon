@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowRight, Recycle, Leaf } from 'lucide-react';
 import logoPesat from '../../assets/IDBU.png'; // Pastikan path ini sesuai dengan lokasi gambar Anda
+import { Link } from 'react-router-dom';
 
 export default function PesatPreview({ onNavigate }) {
   return (
@@ -37,13 +38,13 @@ export default function PesatPreview({ onNavigate }) {
         </p>
 
         {/* Tombol CTA (Warna Leaf/Accent) */}
-        <button 
-          onClick={() => onNavigate('pesat')}
+        <Link
+          to="/pesat" 
           className="px-8 py-4 bg-[#F6C67A] text-[#041D44] font-bold rounded-xl hover:bg-[#FFF8EC] hover:scale-105 transition-all shadow-md flex items-center gap-2"
         >
           Lihat Detail Program
           <ArrowRight className="w-5 h-5" />
-        </button>
+        </Link>
       </div>
 
       {/* Gambar Poster (Sebelah Kanan) */}

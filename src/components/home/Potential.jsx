@@ -5,7 +5,7 @@ export default function Potential() {
   const potentials = [
     {
       title: "Arang Briket Kualitas Ekspor",
-      desc: "Pemanfaatan limbah batok kelapa menjadi arang briket bernilai ekonomis tinggi, tahan lama, dan ramah lingkungan.",
+      desc: "Pemanfaatan limbah sekam padi menjadi arang briket bernilai ekonomis tinggi, tahan lama, dan ramah lingkungan.",
       icon: <Flame className="w-8 h-8 text-orange-500" />,
       color: "bg-orange-50"
     },

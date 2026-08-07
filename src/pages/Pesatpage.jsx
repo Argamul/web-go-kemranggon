@@ -1,8 +1,9 @@
 import React from 'react';
-import { ArrowLeft, Recycle, Target, Lightbulb, Users, Globe, ChevronDown } from 'lucide-react';
-import logoPesat from '../assets/IDBU.png'; // Pastikan path ini sesuai dengan lokasi gambar Anda
+import { Recycle, Target, Lightbulb, Users, Globe } from 'lucide-react';
+import logoPesat from '../assets/IDBU.png'; 
+import BackButton from '../components/ui/BackButton.jsx';
 
-export default function Pesatpage({ onNavigate }) {
+export default function Pesatpage() {
   // Data Mockup untuk FAQ
   const faqs = [
     { q: "Apa itu program PESAT?", a: "PESAT (Peduli Sampah Terpilah) adalah program pemberdayaan masyarakat yang diinisiasi untuk mengelola sampah rumah tangga dari sumbernya melalui pemilahan dan daur ulang." },
@@ -16,13 +17,9 @@ export default function Pesatpage({ onNavigate }) {
       {/* Hero Section PESAT */}
       <div className="bg-[#028736] text-[#FFF8EC] pt-12 pb-20 px-4 relative overflow-hidden">
         <div className="max-w-7xl mx-auto relative z-10">
-          <button 
-            onClick={() => onNavigate('home')}
-            className="inline-flex items-center gap-2 text-[#FFF8EC] hover:text-[#F6C67A] transition-colors mb-8 font-medium"
-          >
-            <ArrowLeft className="w-5 h-5" />
-            Kembali
-          </button>
+          
+          {/* Tombol Kembali */}
+          <BackButton />
           
           <div className="flex flex-col md:flex-row items-center gap-12">
             <div className="w-full md:w-1/2">
@@ -40,9 +37,27 @@ export default function Pesatpage({ onNavigate }) {
               </div>
             </div>
             
-            <div className="w-full md:w-1/2 flex justify-center">
-               {/* Gunakan gambar logo/poster PESAT Anda di sini */}
-              <img src={logoPesat} alt="Logo PESAT" className="w-full max-w-md rounded-2xl shadow-2xl border-4 border-[#FFF8EC] rotate-2" />
+            <div className="w-full md:w-1/2 flex flex-col items-center justify-center">
+              {/* Gambar dengan lazy load */}
+              <img 
+                src={logoPesat} 
+                alt="Logo PESAT" 
+                loading="lazy" 
+                className="w-full max-w-md rounded-2xl shadow-2xl border-4 border-[#FFF8EC] rotate-2" 
+              />
+              
+              {/* TOMBOL DUMMY PDF PESAT (Preview / Download) */}
+              <div className="mt-8 text-center">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-[#F6C67A] text-[#041D44] px-6 py-3 rounded-xl font-bold hover:bg-yellow-500 transition-colors shadow-lg"
+                >
+                  👁️ Preview / Download Panduan PESAT (PDF)
+                </a>
+                <p className="text-sm text-green-200 mt-2">*Link dokumen masih dummy</p>
+              </div>
             </div>
           </div>
         </div>
